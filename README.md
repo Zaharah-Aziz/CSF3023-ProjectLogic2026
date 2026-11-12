@@ -1,1 +1,5 @@
 # CSF30323-ProjectLogic2026
+
+Title:
+Group member: 1. SITI KHADIJAH AZ ZAHARAH BINTI ABD AZIZ (S88880)
+              2. DIWASHRI A/P JAYABALAN (S87294)
